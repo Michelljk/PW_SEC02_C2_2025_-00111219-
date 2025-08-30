@@ -1,0 +1,212 @@
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4; 
+    color: #333;
+}
+
+.header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+.header p {
+    margin: 0;
+    font-size: 18px;
+}
+
+.buttons-container {
+    display: flex;
+    justify-content: flex-start;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.buttons-container button {
+    background-color: #4889d4a7; /* Red */
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.buttons-container button:hover {
+    background-color: #609ee1;
+}
+
+main {
+    padding: 20px;
+    max-width: 1200px; 
+    margin: 0 auto; 
+}
+
+.intro-section {
+    background-color: #fff; 
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.intro-section h2 {
+    color: #333;
+    font-size: 24px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.intro-section p {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.intro-section ul {
+    margin: 10px 0;
+    padding-left: 20px;
+}
+
+.intro-section li {
+    margin-bottom: 5px;
+}
+
+.cities-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 70px;
+    justify-content: center;
+}
+
+.city-card {
+    background-color: #fff; 
+    color: #333; 
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    flex: 1;
+    min-width: 280px;
+    max-width: 350px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+.city-card h3 {
+    font-size: 22px;
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #283232; 
+    border-bottom: 1px solid #512cc072; 
+    padding-bottom: 5px;
+}
+
+.city-card p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+    color: #555;
+}
+
+.city-card .city-description {
+    font-weight: bold;
+    color: #333;
+}
+
+.footer {
+    background-color: #1E90FF; 
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.footer-text {
+    margin: 0;
+    font-size: 18px;
+}
+
+#footer-image-container {
+    margin-top: 10px;
+}
+
+#footer-image-container img {
+    max-width: 150px;
+    height: auto;
+    border-radius: 4px;
+}
+
+/* Estilos para layout en filas */
+.cities-container.row-layout {
+    flex-direction: column;
+    align-items: center;
+}
+
+.cities-container.row-layout .city-card {
+    width: 100%; 
+    max-width: 1200px; 
+    margin: 0 auto; 
+}
+
+/* Estilos para cambio de color */
+.city-title.changed-color {
+    color: #07613dee; 
+    border-color: #177e3b6e;
+}
+
+.city-description.changed-color {
+    color: #9C27B0; 
+}
+
+.city-details.changed-color,
+.city-extra.changed-color {
+    color: #dda311db;
+}
+
+@media (max-width: 768px) {
+    .header h1 {
+        font-size: 30px;
+    }
+    .header p {
+        font-size: 16px;
+    }
+    .buttons-container {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .buttons-container button {
+        width: 100%;
+    }
+    .intro-section h2 {
+        font-size: 20px;
+    }
+    .intro-section p,
+    .intro-section li {
+        font-size: 14px;
+    }
+    .cities-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .city-card {
+        width: 90%;
+        max-width: none;
+    }
+    .city-card h3 {
+        font-size: 20px;
+    }
+    .city-card p {
+        font-size: 14px;
+    }
+    .footer-text {
+        font-size: 16px;
+    }
+}
